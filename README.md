@@ -159,3 +159,7 @@ H100'ün donanımsal potansiyelini tam olarak kullanmak için modern yazılım k
 ## 🛠️ Katkıda Bulunma
 
 Bu araştırma deposu topluluk katkılarına açıktır. Yeni model verileri veya sağlayıcı güncellemeleri için lütfen bir **Pull Request (PR)** gönderin veya **Issue** açın.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
